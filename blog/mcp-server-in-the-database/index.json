@@ -1,0 +1,12 @@
+{
+  "title": "An MCP Server in the Database: Why I Skipped the API Layer Entirely",
+  "date": "2026-07-25",
+  "draft": true,
+  "tags": [
+    "MCP",
+    "architecture",
+    "no-API"
+  ],
+  "pillar": "Agent-Direct Architecture",
+  "source": "ai-drafted"
+}
