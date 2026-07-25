@@ -1,0 +1,27 @@
+<p>Colors and a handful of layout values are real, editable data — change your palette by asking, and it shows up in the actual generated stylesheet at the next build. No CSS file ever needs touching.</p>
+
+<h2>What's actually editable</h2>
+
+<p>A fixed, known set of color and length tokens — not open-ended CSS. That's deliberate: a token name is meaningless without matching styles elsewhere already referencing it, and writing that part is Engineer/template work, not something this tier reaches. The current set:</p>
+
+<table>
+<thead><tr><th>Token</th><th>Purpose</th></tr></thead>
+<tbody>
+<tr><td><code>color-bg</code></td><td>Page background</td></tr>
+<tr><td><code>color-text</code></td><td>Body text</td></tr>
+<tr><td><code>color-accent</code></td><td>Links and highlights</td></tr>
+<tr><td><code>callout-info</code> / <code>-warning</code> / <code>-danger</code> / <code>-success</code></td><td>The four callout variants</td></tr>
+<tr><td><code>content-width</code></td><td>Reading-column width</td></tr>
+<tr><td><code>gap-sm</code> / <code>-md</code> / <code>-lg</code></td><td>Spacing used by the layout primitives (stack, wrap, carousel)</td></tr>
+</tbody>
+</table>
+
+<h2>Light and dark, together</h2>
+
+<p>Every color takes a light and a dark value at once — there's no separate dark-mode system to configure. A visitor's own device preference decides which value renders; changing a token changes both modes in the same edit.</p>
+
+<blockquote class="callout-info">Changes are stored as the difference from the built-in defaults, not a full restatement of every value — so a one-color change produces a small, readable diff, not a wall of unrelated values.</blockquote>
+
+<h2>What isn't here yet</h2>
+
+<p>Site-wide navigation (the top nav's links and labels) is real, editable data in the underlying system, but isn't currently exposed as a tool on this connector — that's a known gap, not a permanent limitation. Anything beyond colors, spacing, and content width — a new component, a new page template — is Engineer/template-tier work: real code, reviewed the normal way, not something this tier writes directly.</p>
