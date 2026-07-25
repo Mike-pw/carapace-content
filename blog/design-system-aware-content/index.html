@@ -1,0 +1,11 @@
+<p>Freeform rich text is where design systems go to die. Give a CMS unrestricted HTML and eventually someone pastes in an inline style attribute that breaks your dark mode, or a class name that doesn't exist in your CSS. Carapace avoids the problem by never allowing it in the first place.</p>
+<h2>An explicit vocabulary</h2>
+<p>Every post is checked against a small, explicit list of allowed tags, attributes, and — critically — class values. There's no open-ended custom class. A blockquote can only be styled as one of four callout variants:</p>
+<blockquote class="callout-success">This is what a callout-success looks like when it renders.</blockquote>
+<blockquote class="callout-danger">And this is callout-danger — reserved for the things readers really shouldn't skip.</blockquote>
+<h2>Syntax highlighting, the same way</h2>
+<p>Code blocks work the same way: a language class from a fixed list, nothing invented on the fly.</p>
+<pre><code class="language-python">def render(post):
+    assert post.html in allowed_vocabulary
+    return sanitize(post.html)</code></pre>
+<p>The upside isn't just security — it's consistency. Every post, whoever or whatever wrote it, ends up looking like it belongs on the same site.</p>
