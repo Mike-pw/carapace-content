@@ -1,0 +1,12 @@
+{
+  "title": "The carapace://style-guide Pattern: Enforcing Visual Sanity on Generative UI",
+  "date": "2026-07-25",
+  "draft": true,
+  "tags": [
+    "style-guide",
+    "generative UI",
+    "sanitize-html"
+  ],
+  "pillar": "Layout Guardrails",
+  "source": "ai-drafted"
+}
