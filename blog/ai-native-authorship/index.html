@@ -1,0 +1,11 @@
+<p>Most CMS products added "AI features" after the fact — a summarize button bolted onto a rich text editor. Carapace was designed the other way around: assume the primary author is often an agent, and build the interface an agent actually wants.</p>
+<h2>Tools, not a text box</h2>
+<p>An agent working on Carapace content doesn't scrape a web form. It calls typed tools — <code>create_entry</code>, <code>edit_entry</code>, <code>diff</code>, <code>publish_content</code> — each one validated against the same allowlist a human's edit would be. There's no special, looser path for automation.</p>
+<ul>
+<li>Every draft is inspectable with <code>diff</code> before it ships</li>
+<li>Every write is allowlist-checked, not just trusted because it's the bot</li>
+<li>Every publish and rollback is a real, attributable commit</li>
+</ul>
+<blockquote class="callout-warning">Letting an agent write your blog isn't scary if every action it takes is the same reviewable, revertible action a person would take.</blockquote>
+<h2>Draft locking</h2>
+<p>Because posts live on branches, two agents — or an agent and a human — can't silently clobber each other's edits. The lock is the branch itself, not a database row with a "checked out by" column.</p>
