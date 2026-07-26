@@ -1,0 +1,105 @@
+<p>This post exists purely as a stress test — every real component and vocabulary piece currently shipped, used in one place, on purpose. Not meant to be a real article. If you're reading this on the live site, it's safe to delete once it's served its purpose.</p>
+
+<h2>Callouts — all four variants</h2>
+
+<blockquote class="callout-info">Info: neutral, supporting detail. This is the default callout tone.</blockquote>
+<blockquote class="callout-success">Success: something confirmed working, a positive result.</blockquote>
+<blockquote class="callout-warning">Warning: worth pausing on, not necessarily wrong.</blockquote>
+<blockquote class="callout-danger">Danger: a real risk, a hard limit, something to take seriously.</blockquote>
+
+<h2>Layout primitives: stack + wrap</h2>
+
+<p>A horizontal stack, three items, large gap:</p>
+<stack direction="row" gap="lg">
+<card><stack><p><strong>Fast</strong></p><p>Zero client JS by default.</p></stack></card>
+<card><stack><p><strong>Safe</strong></p><p>Content can't execute anything.</p></stack></card>
+<card><stack><p><strong>Simple</strong></p><p>Git is the database.</p></stack></card>
+</stack>
+
+<p>The same three cards in a wrap instead, so they reflow naturally rather than staying a fixed row:</p>
+<wrap gap="sm">
+<card><p>Reflow One</p></card>
+<card><p>Reflow Two</p></card>
+<card><p>Reflow Three</p></card>
+</wrap>
+
+<h2>Columns — fractional splits</h2>
+
+<p>Half and half:</p>
+<stack direction="row">
+<column width="half"><p>Left half. Good for a two-column comparison or a text-plus-aside layout.</p></column>
+<column width="half"><p>Right half. Same width, mirrored.</p></column>
+</stack>
+
+<p>Two-fifths and three-fifths — an asymmetric split:</p>
+<stack direction="row">
+<column width="two-fifths"><p>Narrower column — a sidebar-style note.</p></column>
+<column width="three-fifths"><p>Wider column — the main point gets more room.</p></column>
+</stack>
+
+<h2>Carousel — horizontal scroll, no JS</h2>
+
+<carousel gap="md">
+<img src="https://picsum.photos/seed/carapace1/900/500" alt="Placeholder image one, wide aspect ratio">
+<img src="https://picsum.photos/seed/carapace2/900/500" alt="Placeholder image two, wide aspect ratio">
+<img src="https://picsum.photos/seed/carapace3/900/500" alt="Placeholder image three, wide aspect ratio">
+</carousel>
+
+<h2>Section width presets</h2>
+
+<section width="full-bleed">
+<img src="https://picsum.photos/seed/carapacehero/1600/500" alt="A full-bleed hero-style placeholder image, breaking to the viewport edge">
+</section>
+
+<p>The image above should break past the normal reading column. This paragraph is back to standard width.</p>
+
+<h2>Video embed</h2>
+
+<video-embed provider="youtube" id="dQw4w9WgXcQ" title="Test embed — safe to remove"></video-embed>
+
+<h2>Code, two languages</h2>
+
+<pre><code class="language-python">def sanitize(html: str) -&gt; str:
+    return allowlist.clean(html)</code></pre>
+
+<pre><code class="language-typescript">function sanitize(html: string): string {
+  return allowlist.clean(html);
+}</code></pre>
+
+<h2>Tables</h2>
+
+<table>
+<thead><tr><th scope="col">Tier</th><th scope="col">Writes directly?</th><th scope="col">Reviewed?</th></tr></thead>
+<tbody>
+<tr><td>Content</td><td>Yes, an agent can</td><td>Allowlist-checked, not human-reviewed per edit</td></tr>
+<tr><td>Style</td><td>Yes, within a fixed vocabulary</td><td>Same — validated, not per-edit reviewed</td></tr>
+<tr><td>Execution</td><td>No, never</td><td>Always, every time, by a human</td></tr>
+</tbody>
+</table>
+
+<h2>Figure, figcaption, aside</h2>
+
+<figure>
+<img src="https://picsum.photos/seed/carapacefigure/800/450" alt="A figure-wrapped placeholder image">
+<figcaption>A real caption, semantically tied to its image via figure/figcaption.</figcaption>
+</figure>
+
+<aside>
+<p>An aside — a tangent or a side note that isn't part of the main flow of the article.</p>
+</aside>
+
+<h2>Buttons</h2>
+
+<p><a href="/docs/" class="button-primary">Primary button</a> <a href="/docs/" class="button-secondary">Secondary button</a></p>
+
+<h2>Plain lists, for completeness</h2>
+
+<ul>
+<li>An unordered item with <strong>bold</strong> and <em>italic</em> text</li>
+<li>Another item with a <a href="/blog/">plain link</a></li>
+</ul>
+
+<ol>
+<li>Ordered item one</li>
+<li>Ordered item two</li>
+</ol>
