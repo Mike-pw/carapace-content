@@ -1,0 +1,16 @@
+{
+  "title": "Carapace vs. Database-Driven CMS (Strapi/WordPress)",
+  "date": "2026-07-27",
+  "draft": false,
+  "tags": [
+    "Strapi",
+    "WordPress",
+    "database-driven CMS"
+  ],
+  "excerpt": "Flat-file simplicity versioned in git vs. a database, a separate admin server, and everything that comes with maintaining both.",
+  "seoMetadata": {
+    "description": "How Carapace compares to Strapi and WordPress — flat-file, git-native content vs. a database-backed CMS."
+  },
+  "category": "Architectural Trade-offs",
+  "source": "ai-drafted"
+}
