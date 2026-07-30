@@ -1,0 +1,13 @@
+<p>Strapi and WordPress both put a real database and a real admin server between you and your content. That's the traditional shape of a CMS, and it's genuinely the right shape for a lot of sites. Carapace makes a different bet: that for a content-shaped site — a blog, docs, marketing pages — you don't actually need either one.</p>
+
+<h2>The actual difference</h2>
+
+<p>There's no database in Carapace at all. Git is the content store — every post is a file, every edit is a commit, every draft is a branch. There's no server process to keep running, patch, or back up separately from the code itself; the content repository already has full version history built in, for free.</p>
+
+<p>Practically, that means no database credentials to secure, no server uptime to monitor for the CMS specifically, and a bad edit is a `git revert` away from undone — not a restore-from-backup operation.</p>
+
+<blockquote class="callout-warning">This is a deliberate, structural limitation, not an oversight: Carapace has no query engine and no relational data model. It's a content system, not a database-backed application.</blockquote>
+
+<h2>Where Strapi is still the better choice</h2>
+
+<p>If you need highly transactional or relational data — e-commerce inventory, complex user accounts and permissions, content with many-to-many relationships beyond simple tags — that's exactly what a real database is good at, and exactly what Carapace doesn't try to replace. Strapi's plugin ecosystem and REST/GraphQL API are also real strengths if a separate frontend or mobile app needs to consume your content programmatically; Carapace has no API layer by design, so that specific use case isn't a fit here.</p>
