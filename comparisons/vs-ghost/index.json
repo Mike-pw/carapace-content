@@ -6,7 +6,7 @@
     "Ghost",
     "publishing platform"
   ],
-  "excerpt": "Ghost is a full Node server, database, and admin UI you run (or pay Ghost(Pro) to run) \\u2014 Carapace has zero runtime on the read path.",
+  "excerpt": "Ghost is a full Node server, database, and admin UI you run (or pay Ghost(Pro) to run) — Carapace has zero runtime on the read path.",
   "seoMetadata": {
     "description": "How Carapace compares to Ghost — zero-runtime static content vs. a full publishing platform with newsletters and memberships."
   },
