@@ -1,7 +1,7 @@
 {
   "title": "Pricing",
   "date": "2026-07-27",
-  "draft": false,
+  "draft": true,
   "excerpt": "The core is free and open-source, forever. Self-hosting costs whatever your own Cloudflare and GitHub usage costs.",
   "seoMetadata": {
     "description": "Carapace pricing: free and open-source core, self-hosted on your own Cloudflare and GitHub accounts."
